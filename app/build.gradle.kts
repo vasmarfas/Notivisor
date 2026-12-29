@@ -3,6 +3,21 @@ plugins {
     alias(libs.plugins.compose.compiler)
 }
 
+abstract class LicenseAssets : Sync() {
+    @get:OutputDirectory
+    abstract val output: DirectoryProperty
+}
+
+androidComponents.onVariants { variant ->
+    val licenses = tasks.register<LicenseAssets>("${variant.name}LicenseAssets") {
+        from(rootDir) {
+            include("LICENSE", "PROJECT.txt", "THIRD_PARTY_LICENSES.md")
+        }
+        into(output)
+    }
+    variant.sources.assets?.addGeneratedSourceDirectory(licenses, LicenseAssets::output)
+}
+
 android {
     namespace = "com.vasmarfas.notivisor"
     compileSdk = 37
@@ -94,8 +109,11 @@ dependencies {
     implementation(libs.shizuku.provider)
 
     implementation(libs.dadb)
-    implementation(libs.libadb.android)
-    implementation(libs.sun.security.android)
+    implementation(libs.libadb.android) {
+        exclude(group = "com.github.MuntashirAkon.spake2-java", module = "spake2-android")
+        exclude(group = "com.github.MuntashirAkon.spake2-java", module = "spake2-java")
+    }
+    implementation(libs.bcprov)
     implementation(libs.conscrypt.android)
 
     testImplementation(libs.junit)

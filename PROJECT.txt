@@ -1,0 +1,3 @@
+Notivisor
+https://github.com/vasmarfas/Notivisor
+Copyright (c) 2026 vasmarfas

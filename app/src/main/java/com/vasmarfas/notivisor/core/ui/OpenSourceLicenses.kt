@@ -37,11 +37,10 @@ private enum class License(val title: String, val texts: List<Int>) {
     MIT_SHIZUKU("MIT License", listOf(R.raw.license_mit_shizuku)),
     MIT_BOUNCY_CASTLE("MIT License", listOf(R.raw.license_mit_bouncy_castle)),
     MIT_CHECKER("MIT License", listOf(R.raw.license_mit_checker_qual)),
-    GPL_CLASSPATH(
-        "GNU GPL 2.0 with the Classpath Exception",
-        listOf(R.raw.license_gpl_2_0, R.raw.license_classpath_exception),
+    LIBADB(
+        "Apache License 2.0, BSD-3-Clause, MIT",
+        listOf(R.raw.license_libadb_notices, R.raw.license_apache_2_0),
     ),
-    LGPL("GNU LGPL 3.0", listOf(R.raw.license_lgpl_3_0, R.raw.license_gpl_3_0)),
 }
 
 private class Component(
@@ -53,9 +52,14 @@ private class Component(
 )
 
 private val COMPONENTS = listOf(
-    Component("scrcpy server", "Romain Vimont, Genymobile", License.APACHE, "github.com/Genymobile/scrcpy"),
     Component(
-        "AndroidX, Jetpack Compose, CameraX, Media3",
+        "scrcpy server 4.1",
+        "2018 Genymobile, 2018-2026 Romain Vimont",
+        License.APACHE,
+        "github.com/Genymobile/scrcpy",
+    ),
+    Component(
+        "AndroidX, Jetpack Compose, CameraX",
         "The Android Open Source Project",
         License.APACHE,
         "android.googlesource.com/platform/frameworks/support",
@@ -74,7 +78,7 @@ private val COMPONENTS = listOf(
     Component(
         "libadb-android",
         "Muntashir Al-Islam",
-        License.APACHE,
+        License.LIBADB,
         "github.com/MuntashirAkon/libadb-android",
         R.string.license_dual_note,
     ),
@@ -90,19 +94,6 @@ private val COMPONENTS = listOf(
         "Checker Framework developers",
         License.MIT_CHECKER,
         "github.com/typetools/checker-framework",
-    ),
-    Component(
-        "sun-security-android",
-        "Muntashir Al-Islam, Oracle and/or its affiliates",
-        License.GPL_CLASSPATH,
-        "github.com/MuntashirAkon/sun-security-android",
-    ),
-    Component(
-        "spake2-java",
-        "Muntashir Al-Islam",
-        License.LGPL,
-        "github.com/MuntashirAkon/spake2-java",
-        R.string.license_lgpl_note,
     ),
 )
 

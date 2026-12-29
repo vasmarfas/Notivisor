@@ -138,14 +138,25 @@ itself goes over plain HTTP, so keep it for a network you trust.
 
 ## Contributing
 
-Issues and pull requests are welcome. Forking to prepare one is the normal workflow and isn't
-restricted; see [`NOTICE.md`](NOTICE.md) for what is and isn't permitted beyond that. When reporting
-a connection problem, the log at the bottom of the Statistics card is the useful part.
+Pull requests are welcome. Authors of accepted changes are credited in the project history and [contributor list](https://github.com/vasmarfas/Notivisor/graphs/contributors).
+
+You may fork the repository to prepare a pull request. By submitting a PR you accept section 5 of
+[LICENSE](LICENSE). You retain authorship and allow the maintainer to use your work commercially,
+relicense it and grant sublicenses.
+
+Check the box in the PR template to record your agreement. No separate form is needed. If you
+send a patch in an issue, explicitly confirm there that you accept section 5 for that patch. Bug
+reports need no confirmation.
+
+Issues are welcome. For connection problems, include the log at the bottom of the Statistics card.
 
 ## License
 
-Source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE), with additional terms in
-[`NOTICE.md`](NOTICE.md): redistribution only by contributing back to this repository, and the
-Notivisor name, icon and package ID may not be used on any other build. Personal use and
-modification are unrestricted; commercial use needs a separate agreement. See [`terms.md`](terms.md)
-for the terms of using the app itself.
+Copyright (c) 2026 vasmarfas
+
+The [vasmarfas Personal Use License 1.0](LICENSE) lets you build, modify and use your own copy for free for personal, noncommercial purposes.
+Get prior written permission to distribute code or builds, publish or promote an independent fork, port, rebranded version or rewrite, or use the software commercially.
+Only the maintainer may submit the app to stores. Official builds are for personal, noncommercial use unless separate terms apply.
+Requests for exceptions are welcome. For attributed noncommercial reuse or commercial licensing, [open an issue](https://github.com/vasmarfas/Notivisor/issues) or email [admin@vasmarfas.com](mailto:admin@vasmarfas.com).
+
+[Third-party licenses](THIRD_PARTY_LICENSES.md) and [terms of use](terms.md).

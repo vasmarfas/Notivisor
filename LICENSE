@@ -1,73 +1,82 @@
-# PolyForm Noncommercial License 1.0.0
+# vasmarfas Personal Use License 1.0
 
-<https://polyformproject.org/licenses/noncommercial/1.0.0>
+## 1. Scope and acceptance
 
-## Acceptance
+The original maintainer is vasmarfas (https://github.com/vasmarfas). The project is the work the maintainer offers under these terms. The official repository is the source repository designated by the maintainer. A lawful successor who takes over the project and is identified there becomes the maintainer for future versions, permissions, notices and submissions. Control of a repository alone does not transfer rights.
 
-In order to get any license under these terms, you must agree to them as both strict obligations and conditions to all your licenses.
+"Software" means the project's source code, documentation, assets and builds offered under these terms, to the extent the maintainer can license them. Section 5 governs contributions separately.
 
-## Copyright License
+These terms do not withdraw earlier grants, change the terms of past contributions or override third-party licenses. Each license applies to the material it covers. If the maintainer expressly offers a particular build under separate end-user terms, those terms govern use of that build to the extent stated. Only the maintainer may submit the Software to app stores. Unless separate end-user terms expressly provide otherwise, official store builds are for personal, noncommercial use. Commercial use requires the maintainer's prior written permission.
 
-The licensor grants you a copyright license for the software to do everything you might do with the software that would otherwise infringe the licensor's copyright in it for any permitted purpose.  However, you may only distribute the software according to [Distribution License](#distribution-license) and make changes or new works based on the software according to [Changes and New Works License](#changes-and-new-works-license).
+By copying, installing, running or modifying the Software in reliance on this license after the terms have been made available to you, you accept them. If you do not agree, do not exercise rights that depend on this license. Reading these terms and exercising independent legal rights do not require acceptance.
 
-## Distribution License
+## 2. Personal use
 
-The licensor grants you an additional copyright license to distribute copies of the software.  Your license to distribute covers distributing the software with changes and new works permitted by [Changes and New Works License](#changes-and-new-works-license).
+The maintainer grants you, as an individual, a worldwide, non-exclusive, non-transferable license for the duration of the relevant exclusive rights, subject to these terms. It is free of charge, with no royalties or other license fees. No usage reports are due.
 
-## Notices
+For your own private, noncommercial use you may download, copy, back up, compile, install and run the Software on devices, in private accounts or on infrastructure you control and are authorized to use. This includes private repositories, cloud backups and private automated builds. A provider may process copies solely to perform those tasks for you. Keep access private and preserve copyright, attribution and license notices.
 
-You must ensure that anyone who gets a copy of any part of the software from you also gets a copy of these terms or the URL for them above, as well as copies of any plain-text lines beginning with `Required Notice:` that the licensor provided with the software.  For example:
+The purpose of use matters. Personal use on a work device is allowed with the device owner's permission. Use for an organization, including a school or nonprofit, requires separate permission.
 
-> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+For the acts permitted by sections 2 and 3, the maintainer also grants you a worldwide, non-exclusive, non-transferable, free patent license under claims necessarily infringed by those acts with the Software as supplied, only to the extent the maintainer can grant it. It lasts for the life of those claims, subject to section 7.
 
-## Changes and New Works License
+## 3. Development and review
 
-The licensor grants you an additional copyright license to make changes and new works based on the software for any permitted purpose.
+You may study, test, adapt and modify your own copy for private, noncommercial use. You may change local identifiers for building and testing. Keep private changes to yourself unless you use the contribution process below or obtain written permission under section 4. Permission to modify your copy does not grant or imply any offer or license to third parties to use your modifications or any work based on the Software.
 
-## Patent License
+You may fork the official repository to prepare a contribution and share the necessary source changes through branches, patches, pull requests and review. A pull request includes a merge request. You may send test builds privately to the maintainer or reviewers designated in writing, solely for review. These permissions continue if the project is commercialized or transferred. Keeping a closed pull request branch solely as an unpromoted archive of that review is permitted for personal, noncommercial purposes, provided you do not distribute builds or offer it as an independent project.
 
-The licensor grants you a patent license for the software that covers patent claims the licensor can license, or becomes able to license, that you would infringe by using the software.
+For that contribution you may run automated checks in the official repository or a fork. Temporary test artifacts automatically exposed by the hosting platform are allowed only as generated by the official project's review workflows, without expanding access or retention. This does not authorize releases, public build links, manual uploads of binaries or attaching builds to public comments.
 
-## Noncommercial Purposes
+Rights granted under the terms of the hosting platform, including the right to fork a public repository on GitHub, remain in effect.
 
-Any noncommercial purpose is a permitted purpose.
+## 4. Permission required
 
-## Personal Uses
+Unless expressly allowed by this license or independently permitted, obtain the relevant rights holders' prior written permission before doing any of the following.
 
-Personal use for research, experiment, and testing for the benefit of public knowledge, personal study, private entertainment, hobby projects, amateur pursuits, or religious observance, without any anticipated commercial application, is use for a permitted purpose.
+- Distribute, publish, mirror, sell, rent, sublicense, transfer or otherwise supply the Software, a modification, a translation, a port, a rewrite or any other derivative work or protected part to others, even free of charge. This includes source copies, binaries, app stores, downloadable builds, containers, preinstalled devices and hosted services, whether created manually or with automated or AI tools.
+- Publish, promote, advertise or offer your own build, fork, modification, port or rewrite derived from the Software, with or without a new name, icon, programming language, application ID, package name or signing key. Changing the branding or implementation language does not grant distribution rights.
+- Use the Software for a business, an employer's operations, professional services or another commercial purpose, including paid access, advertising, resale or bundling with paid goods or services.
+- Use the Software, directly or through automated or AI tools, to train, fine-tune or build a model, dataset or rewritten substitute intended for distribution, public access or commercial use.
 
-## Noncommercial Organizations
+You may link to official releases and refer to the project truthfully. Do not present an unofficial build as official or imply endorsement. No rights in names, marks or logos are granted beyond ordinary display in permitted copies and factual identification.
 
-Use by any charitable organization, educational institution, public research organization, public safety or health organization, environmental protection organization, or government institution is use for a permitted purpose regardless of the source of funding or obligations resulting from the funding.
+Pull requests and honest exception requests, such as attributed noncommercial reuse or commercial licensing, are welcome. To request an exception, use the project's published contact details or open an issue in the official repository. Describe the code, changes, distribution and any commercial use. A written reply from the maintainer may grant permission within the maintainer's rights for the stated recipient and scope. Silence is not permission.
 
-## Fair Use
+## 5. Contributions
 
-You may have "fair use" rights for the software under the law. These terms do not limit them.
+This section is the contribution agreement between you and the maintainer. It governs the additional rights you grant to the maintainer, including for purposes of section D.6 of the GitHub Terms of Service. A separate agreement expressly covering the same contribution prevails where inconsistent.
 
-## No Other Rights
+By intentionally submitting a pull request or patch for inclusion in the official repository after these terms have been made available to you, you accept this section for that submission and the revisions you submit to it. The applicable terms are those presented for the submission. A checkbox or an explicit written reply records your acceptance. No separate form is required.
 
-These terms do not allow you to sublicense or transfer any of your licenses to anyone else, or prevent the licensor from granting licenses to anyone else.  These terms do not imply any other licenses.
+Discussions, bug reports and material expressly excluded from the submission are not contributions. Code posted in an issue is a contribution only if you explicitly identify it and agree in writing to submit it under this section.
 
-## Patent Defense
+A contribution consists of the original material you are authorized to submit, as identified by the repository, account, pull request, commits or patch. Identify other authors, third-party material and applicable licenses. You confirm that you have the authority and any required employer, client or co-author permissions to grant the rights below. If you lack authority, do not submit that material.
 
-If you make any written claim that the software infringes or contributes to infringement of any patent, your patent license for the software granted under these terms ends immediately. If your company makes such a claim, your patent license ends immediately for work on behalf of your company.
+You retain your rights and authorship. You grant the maintainer a worldwide, non-exclusive, royalty-free license, free of charge for the full duration of the relevant exclusive rights, irrevocable to the extent permitted by law. No accounting or usage reports are due. The maintainer may use the contribution alone or with other work, in this or other projects, for any commercial or noncommercial purpose, including the following acts.
 
-## Violations
+- Reproduce, store, run, test, compile, publish, distribute, sell, rent, import, display, perform, communicate and make it available to the public in source, binary and other forms.
+- Edit, correct, shorten, translate, port, adapt, combine, split and create derivative works. To the extent you can consent, you agree to publication and these changes, including additions, omissions and modifications to structure, names and presentation.
+- Offer paid, proprietary, closed-source or open-source versions, choose and change licensing terms, and grant paid or free sublicenses on different terms to others. You expressly consent to sublicensing and further sublicensing through any number of levels within the scope and term of this grant, including to distributors, customers and successors. To the extent permitted by law, the maintainer is not responsible to you for independent acts of sublicensees.
 
-The first time you are notified in writing that you have violated any of these terms, or done anything with the software not covered by your licenses, your licenses can nonetheless continue if you come into full compliance with these terms, and take practical steps to correct past violations, within 32 days of receiving notice.  Otherwise, all your licenses end immediately.
+For patent claims you can license that are necessarily infringed by your contribution alone or combined with the project as submitted, you grant the maintainer a worldwide, non-exclusive license, free of charge for the life of those claims, with the same sublicensing rights, to make, have made, use, offer to sell, sell, import and transfer that implementation.
 
-## No Liability
+To the extent permitted by law, you consent in advance to transfer of this section 5 agreement, including the licenses and related obligations, to a successor that acquires the project or the business operating it and assumes those obligations in writing. The maintainer must give you written notice where required by law and comply with any other required formalities.
 
-***As far as the law allows, the software comes as is, without any warranty or condition, and the licensor will not be liable to you for any damages arising out of these terms or the use or nature of the software, under any kind of legal claim.***
+Contributors are credited under their submitted names or handles in the project history and contributor list where maintained. You authorize this attribution. Where permitted by law, you also authorize use and publication without naming you, including in other projects, product interfaces and marketing. This does not transfer authorship or waive non-waivable rights. The maintainer need not merge the contribution or publish source code. Sections 2 to 4 do not restrict the maintainer's exercise of this grant.
 
-## Definitions
+## 6. Other rights
 
-The **licensor** is the individual or entity offering these terms, and the **software** is the software the licensor makes available under these terms.
+These terms do not restrict independently developed software created without copying or deriving from the Software, unprotected ideas or facts, rights under other licenses or acts permitted by mandatory law. They do not restrict rights required by third-party licenses, including applicable rights to replace or modify a library, relink with it and reverse engineer for debugging those changes. No other patent rights are granted. Rights not granted are reserved.
 
-**You** refers to the individual or entity agreeing to these terms.
+## 7. Breach and disclaimers
 
-**Your company** is any legal entity, sole proprietorship, or other kind of organization that you work for, plus all organizations that have control over, are under the control of, or are under common control with that organization.  **Control** means ownership of substantially all the assets of an entity, or the power to direct its management and policies by vote, contract, or otherwise.  Control can be direct or indirect.
+Subject to mandatory law, the maintainer may terminate your permissions under sections 2 and 3 only for a material breach and must give written notice describing it. Termination takes effect upon receipt if stated in the notice for a repeated or irremediable breach, deliberate unauthorized distribution or deliberate unauthorized commercial use. In all other cases, termination takes effect 32 calendar days after receipt unless you restore compliance and take reasonable steps to remedy the effects within that period.
 
-**Your licenses** are all the licenses granted to you for the software under these terms.
+Stop unauthorized activity immediately. The remedy period does not authorize otherwise prohibited acts. After termination, remove copies you have no other right to keep. Rights already granted under section 5 survive.
 
-**Use** means anything you do with the software requiring one of your licenses.
+Written notices and permissions may be sent by email or through the repository platform if the sender can be reliably identified and the content preserved. If a provision cannot be enforced, the remaining provisions continue to the extent permitted by law.
+
+TO THE EXTENT PERMITTED BY LAW, THE SOFTWARE AND CONTRIBUTIONS ARE PROVIDED "AS IS", WITHOUT EXPRESS OR IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+To the extent permitted by law, the maintainer and contributors disclaim liability for damages arising from the Software, any contribution or these terms, including direct, indirect, incidental, special or consequential damages, lost profits and lost data. Mandatory rights, remedies and liabilities remain in force.

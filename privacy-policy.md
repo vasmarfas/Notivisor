@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date:** 2026-11-11
+**Effective Date:** 2026-12-29
 
 **Notivisor** ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy
 explains how we collect, use, and safeguard your information when you use our Android application (
@@ -58,7 +58,7 @@ to your own paired device; the browser view described above only answers browser
 network and never contacts anything itself. Nothing about your usage of the App is reported to us or
 to anyone else.
 
-The source code of the App is available for review on GitHub, under a noncommercial license.
+The source code is available on GitHub under the [vasmarfas Personal Use License 1.0](LICENSE).
 
 ## 3. Permissions
 
