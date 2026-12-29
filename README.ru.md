@@ -87,6 +87,8 @@ Notivisor не делает ни того, ни другого. Сторонне
 adb install -r app/build/outputs/apk/full/debug/app-full-debug.apk
 ```
 
+По умолчанию release APK собираются без подписи. Перед публикацией подпишите их прежним ключом релиза.
+
 Нужен JDK 17, остальное подтянет Gradle wrapper.
 
 Сборок две. `full` идёт на GitHub и в Google Play. `rustore` — то же приложение без

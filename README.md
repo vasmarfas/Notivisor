@@ -84,6 +84,8 @@ Building from source:
 adb install -r app/build/outputs/apk/full/debug/app-full-debug.apk
 ```
 
+Release APKs are unsigned by default. Sign with the existing release key before distribution.
+
 JDK 17. Everything else comes from the Gradle wrapper.
 
 There are two flavors. `full` is the one for GitHub and Google Play. `rustore` is the same app

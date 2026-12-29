@@ -2,8 +2,8 @@
 
 **Effective Date:** 2026-12-29
 
-These Terms of Use ("Terms") govern your use of **Notivisor** (the "App"), developed by vasmarfas ("
-we," "our," or "us"). By downloading, installing, or using the App, you agree to these Terms. If you
+These Terms of Use ("Terms") govern your use of **Notivisor** (the "App"), developed by vasmarfas
+("we," "our," or "us"). By downloading, installing, or using the App, you agree to these Terms. If you
 don't agree, don't use the App.
 
 ## 1. What the App Does

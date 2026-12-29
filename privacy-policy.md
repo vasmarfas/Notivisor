@@ -3,8 +3,8 @@
 **Effective Date:** 2026-12-29
 
 **Notivisor** ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy
-explains how we collect, use, and safeguard your information when you use our Android application (
-the "App").
+explains how we collect, use, and safeguard your information when you use our Android application
+(the "App").
 
 ## 1. Information Collection and Use
 
